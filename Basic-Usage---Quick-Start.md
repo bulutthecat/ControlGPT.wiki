@@ -25,3 +25,4 @@ The second google account is optional, although the program will throw a non-fat
 2. > A working App password which is under the (gmail > PC) option. (you can look this up online)
 
 Now you have all the proper accounts setup for ChatGPT to work. 
+lets move on to the ChatGPT conversation ID. although this is not required, it is almost necessary for the programs other functions (like executing commands). The way we can tell ChatGPT how to control our computer is through a rule-set; our program comes with one already in it so you don't have to make your own. The rule-set tells ChatGPT the method it has to use to be able to control our computer or other devices, for example: if we ask TalkGPT to create a file on our desktop, that would be forwarded to ChatGPT, which would respond according to the rule-set (if you are using our rule-set it would respond with COMmand-(the command to be executed in CMD), our program will execute everything after "COMmand-").
