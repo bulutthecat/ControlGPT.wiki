@@ -38,3 +38,18 @@ The way we can tell ChatGPT how to control our computer is through a rule-set; o
 
 And that's it, after entering everything into the program it should work fine, (please note that you have to enter your ChatGPT affiliated account First and then after that it will prompt you for the next email)
 Have Fun!
+
+## Basic Usage
+
+Our bot supports anything that ChatGPT can do, out of the box, without any modifications. and even adds a couple of other features that I think other ChatGPT based Voice assistants should use as well, like system-wide control web automation, and even system app launching and searching.
+
+Previous experiments made by Youtubers and Redditers showed that ChatGPT can be used as a web-browser, and even a command line simulator. So I decided to take it to another level, you can control functions of your computer by using your voice and ask it to execute commands to do something specific like modify a registry or create a file.
+to access these things all you have to do is ask:
+
+create a file in CMD > "hey hal can you create a file on my desktop named file.txt using command prompt?"
+create and run a python script that plays a tone out of the speaker of your computer > "hey hal can you play a tone out of my speakers using python?"
+open a web browser to a Russian news website > "hey hal can you open a russian news website online?"
+search locally on your computer for Microsoft mail > "hey hal can you search locally for a program called mail?"
+
+experiment with it and have fun!
+(note: emails are not currently supported, we are trying to fix the issue as fast as possible)
