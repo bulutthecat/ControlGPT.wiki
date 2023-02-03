@@ -29,7 +29,7 @@ lets move on to the ChatGPT conversation ID.
 although this is not required, it is almost necessary for the programs other functions (like executing commands).
 The way we can tell ChatGPT how to control our computer is through a rule-set; our program comes with one already in it so you don't have to make your own. The rule-set tells ChatGPT the method it has to use to be able to control our computer or other devices, for example: if we ask TalkGPT to create a file on our desktop, that would be forwarded to ChatGPT, which would respond according to the rule-set (if you are using our rule-set it would respond with COMmand-(the command to be executed in CMD), our program will execute everything after "COMmand-").
 
-** HOW TO SETUP RULE-SET AND CONVERSATION ID **
+**HOW TO SETUP RULE-SET AND CONVERSATION ID**
 1. Log into ChatGPT using google on the ChatGPT account you are going to be using
 2. Copy and Paste the prebuilt Rule-set into the ChatGPT prompt and send it. (the rule-set is inside of the main github repo/your project folder)
 3. Wait for it to respond
