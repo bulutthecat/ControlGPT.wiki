@@ -18,3 +18,10 @@ In the first Gmail account you are going to have to enter (the one that is going
 1. > Disabled 2 factor authentication
 2. > A valid ChatGPT account which you are able to login to using the "Google" login option
 
+The second google account is optional, although the program will throw a non-fatal error if you ever try to use it without one. This google account allows the user to send Emails through Google using their App Password, although to be able to use an App password you need to have 2 factor authentication enabled. you can search in your google account settings, or online on how to get an App Password; in short:
+
+**SECOND GOOGLE ACCOUNT MUST HAVE**
+1. > 2 factor authentication enabled
+2. > A working App password which is under the (gmail > PC) option. (you can look this up online)
+
+Now you have all the proper accounts setup for ChatGPT to work. 
